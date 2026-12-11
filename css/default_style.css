@@ -93,3 +93,27 @@ footer {
 footer a {
     color: white;
 }
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #333333;
+    background-color: white;
+    padding: 5px;
+}
+
+th {
+    background-color: #2d3437;
+    color: white;
+    padding: 10px;
+}
+
+table tr:first-child th {
+    border-bottom-width: medium;
+}
+
+table th[rowspan] {
+    border-right-width: medium;
+}
